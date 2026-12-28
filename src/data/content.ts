@@ -1,4 +1,4 @@
-export interface NavSubItem {
+﻿export interface NavSubItem {
   label: string;
   href: string;
 }
