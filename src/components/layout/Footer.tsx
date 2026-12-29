@@ -7,12 +7,11 @@ import { MessageCircle, Facebook, Instagram, Linkedin, Mail, MapPin, Phone } fro
 import { FOOTER_LINKS, SITE_INFO } from "@/data/content";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 
-// Replace these with the company page links
 const SOCIAL_LINKS = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/company/mostech/", Icon: Linkedin },
-  { label: "Facebook", href: "https://www.facebook.com/mostech.ae", Icon: Facebook },
-  { label: "Instagram", href: "https://www.instagram.com/mostech.ae", Icon: Instagram },
-  { label: "WhatsApp", href: "https://wa.me/971502998347", Icon: MessageCircle },
+  { label: "LinkedIn", Icon: Linkedin },
+  { label: "Facebook", Icon: Facebook },
+  { label: "Instagram", Icon: Instagram },
+  { label: "WhatsApp", Icon: MessageCircle },
 ];
 
 export function Footer() {
@@ -52,11 +51,15 @@ export function Footer() {
               {SITE_INFO.description}
             </p>
             <div className="mt-5 flex gap-3">
-              {SOCIAL_LINKS.map(({ label, href, Icon }) => (
-                <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={label}
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 text-white transition-colors hover:bg-white hover:text-navy">
+              {SOCIAL_LINKS.map(({ label, Icon }) => (
+                <span
+                  key={label}
+                  role="img"
+                  aria-label={label}
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 text-white transition-colors hover:bg-white hover:text-navy"
+                >
                   <Icon className="h-4 w-4" aria-hidden="true" />
-                </a>
+                </span>
               ))}
             </div>
           </div>
