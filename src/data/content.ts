@@ -1,4 +1,4 @@
-﻿export interface NavSubItem {
+export interface NavSubItem {
   label: string;
   href: string;
 }
@@ -119,8 +119,8 @@ export const SITE_INFO = {
   logoPath: "/images/Logo_White@4x.png",
   location: "Dubai, UAE",
   address: "Office 408, Business Bay Commercial Tower, Dubai, United Arab Emirates",
-  phone: "+971 4 123 4567",
-  phoneHref: "tel:+97141234567",
+  phone: "+971 54 151 5500",
+  phoneHref: "tel:+971541515500",
   whatsappNumber: "971502998347",
   whatsappHref: "https://wa.me/971502998347",
   email: "info@gtcglobal.ae",
@@ -701,8 +701,8 @@ export const CTA_BANNER = {
   heading: "Let's Build Your Next Project Together",
   subheading:
     "Get in touch with our team for manpower solutions or facilities management.",
-  phoneLabel: "+971 4 123 4567",
-  phoneHref: "tel:+97141234567",
+  phoneLabel: "+971 54 151 5500",
+  phoneHref: "tel:+971541515500",
   ctaLabel: "Request a Quotation",
   ctaHref: "/contact",
   backgroundImage: "/images/hero-worker.jpg",
